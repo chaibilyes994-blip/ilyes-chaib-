@@ -1,0 +1,7 @@
+{
+  "name": "FONTANA | Plomberie 1h",
+  "description": "Service de plomberie moderne à Paris et Val-de-Marne (94). Intervention garantie en moins d'une heure. Tarifs transparents -10% vs marché.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
